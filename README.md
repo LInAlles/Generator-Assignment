@@ -1,4 +1,4 @@
-# Generator-Based Data Processor, Reusable Decorator & Custom Context Manager
+# Generator-Based Data Processor, Reusable Decorator And Custom Context Manager
 
 ## Components
 - Generator Pipeline (`stream_valid_amounts`, `apply_tax`): Lazily filters paid positive records and applies tax one item at a time using `yield`.
